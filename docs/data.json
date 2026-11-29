@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T01:04:21.106866+00:00",
+  "generated_at": "2026-11-29T13:01:25.553303+00:00",
   "week": 12,
   "team_name": "EDP445 Daddy",
   "matchup": {
     "opponent_name": "Torta pounders",
     "my_score": 14.4,
     "opp_score": 90.2,
-    "my_projected": 129.47,
-    "opp_projected": 156.07
+    "my_projected": 128.81,
+    "opp_projected": 152.73
   },
   "lineup": {
     "recommended_starters": [
@@ -65,14 +65,14 @@
       {
         "slot": "WR",
         "player": {
-          "id": 4361370,
-          "name": "Chris Olave",
+          "id": 4569618,
+          "name": "Garrett Wilson",
           "pos": "WR",
-          "pro_team": "NO",
+          "pro_team": "NYJ",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 14.48,
-          "lineup_slot": "WR",
+          "proj_week_pts": 14.27,
+          "lineup_slot": "RB/WR/TE",
           "injury_status": "ACTIVE",
           "percent_owned": -1,
           "percent_started": -1,
@@ -82,14 +82,14 @@
       {
         "slot": "WR",
         "player": {
-          "id": 4569618,
-          "name": "Garrett Wilson",
+          "id": 4426502,
+          "name": "Drake London",
           "pos": "WR",
-          "pro_team": "NYJ",
+          "pro_team": "ATL",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 14.27,
-          "lineup_slot": "RB/WR/TE",
+          "proj_week_pts": 14.19,
+          "lineup_slot": "BE",
           "injury_status": "ACTIVE",
           "percent_owned": -1,
           "percent_started": -1,
@@ -122,7 +122,7 @@
           "pro_team": "JAX",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 6.76,
+          "proj_week_pts": 6.7,
           "lineup_slot": "D/ST",
           "injury_status": "NORMAL",
           "percent_owned": -1,
@@ -150,15 +150,15 @@
       {
         "slot": "RB/WR/TE",
         "player": {
-          "id": 4426502,
-          "name": "Drake London",
+          "id": 4248528,
+          "name": "Christian Watson",
           "pos": "WR",
-          "pro_team": "ATL",
+          "pro_team": "GB",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 14.19,
+          "proj_week_pts": 14.12,
           "lineup_slot": "BE",
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "percent_owned": -1,
           "percent_started": -1,
           "total_points": 0
@@ -167,15 +167,15 @@
     ],
     "bench": [
       {
-        "id": 4248528,
-        "name": "Christian Watson",
+        "id": 4361370,
+        "name": "Chris Olave",
         "pos": "WR",
-        "pro_team": "GB",
+        "pro_team": "NO",
         "bye": null,
         "proj_pts": 0,
-        "proj_week_pts": 14.12,
-        "lineup_slot": "BE",
-        "injury_status": "QUESTIONABLE",
+        "proj_week_pts": 13.89,
+        "lineup_slot": "WR",
+        "injury_status": "ACTIVE",
         "percent_owned": -1,
         "percent_started": -1,
         "total_points": 0
@@ -201,7 +201,7 @@
         "pro_team": "SEA",
         "bye": null,
         "proj_pts": 0,
-        "proj_week_pts": 11.67,
+        "proj_week_pts": 11.56,
         "lineup_slot": "BE",
         "injury_status": "ACTIVE",
         "percent_owned": -1,
@@ -229,7 +229,7 @@
         "pro_team": "LV",
         "bye": null,
         "proj_pts": 0,
-        "proj_week_pts": 7.92,
+        "proj_week_pts": 7.14,
         "lineup_slot": "BE",
         "injury_status": "ACTIVE",
         "percent_owned": -1,
@@ -280,9 +280,10 @@
       }
     ],
     "reasoning": [
-      "Start Drake London (WR) in RB/WR/TE -- 14.2 proj pts, currently on bench."
+      "Start Drake London (WR) in WR -- 14.2 proj pts, currently on bench.",
+      "Start Christian Watson (WR) in RB/WR/TE -- 14.1 proj pts, currently on bench."
     ],
-    "projected_total": 127.44
+    "projected_total": 127.02
   },
   "waiver_targets": [
     {
@@ -290,17 +291,17 @@
       "name": "Chig Okonkwo",
       "pos": "TE",
       "proj_value": 3.24,
-      "percent_owned": 63.39,
-      "percent_started": 39.7,
+      "percent_owned": 63.44,
+      "percent_started": 39.77,
       "recent_activity_note": null
     },
     {
       "id": 3122840,
       "name": "Deshaun Watson",
       "pos": "QB",
-      "proj_value": 1.91,
-      "percent_owned": 48.73,
-      "percent_started": 36.74,
+      "proj_value": 1.04,
+      "percent_owned": 49.3,
+      "percent_started": 37.37,
       "recent_activity_note": null
     },
     {
@@ -308,8 +309,8 @@
       "name": "Kirk Cousins",
       "pos": "QB",
       "proj_value": 0.0,
-      "percent_owned": 72.85,
-      "percent_started": 42.43,
+      "percent_owned": 73.05,
+      "percent_started": 42.76,
       "recent_activity_note": null
     },
     {
@@ -317,7 +318,7 @@
       "name": "Dalton Kincaid",
       "pos": "TE",
       "proj_value": 0.0,
-      "percent_owned": 74.59,
+      "percent_owned": 74.58,
       "percent_started": 17.78,
       "recent_activity_note": null
     },
@@ -326,8 +327,8 @@
       "name": "Jakobi Meyers",
       "pos": "WR",
       "proj_value": -1.77,
-      "percent_owned": 78.59,
-      "percent_started": 35.84,
+      "percent_owned": 78.91,
+      "percent_started": 36.58,
       "recent_activity_note": null
     },
     {
@@ -335,8 +336,8 @@
       "name": "Antonio Williams",
       "pos": "WR",
       "proj_value": -3.0,
-      "percent_owned": 57.25,
-      "percent_started": 27.61,
+      "percent_owned": 57.44,
+      "percent_started": 27.9,
       "recent_activity_note": null
     },
     {
@@ -344,26 +345,17 @@
       "name": "J.J. McCarthy",
       "pos": "QB",
       "proj_value": -4.13,
-      "percent_owned": 34.04,
-      "percent_started": 20.35,
+      "percent_owned": 34.35,
+      "percent_started": 20.72,
       "recent_activity_note": null
-    },
-    {
-      "id": 4360689,
-      "name": "Tyler Shough",
-      "pos": "QB",
-      "proj_value": -5.87,
-      "percent_owned": 60.19,
-      "percent_started": 18.01,
-      "recent_activity_note": "DROPPED by Torta pounders"
     },
     {
       "id": 4430539,
       "name": "Brenton Strange",
       "pos": "TE",
       "proj_value": -5.89,
-      "percent_owned": 53.87,
-      "percent_started": 23.74,
+      "percent_owned": 53.97,
+      "percent_started": 23.87,
       "recent_activity_note": null
     },
     {
@@ -371,8 +363,8 @@
       "name": "Jaylen Waddle",
       "pos": "WR",
       "proj_value": -6.33,
-      "percent_owned": 84.75,
-      "percent_started": 30.89,
+      "percent_owned": 84.74,
+      "percent_started": 30.88,
       "recent_activity_note": "DROPPED by EDPs Cupcake"
     },
     {
@@ -385,21 +377,21 @@
       "recent_activity_note": null
     },
     {
+      "id": 4360689,
+      "name": "Tyler Shough",
+      "pos": "QB",
+      "proj_value": -6.68,
+      "percent_owned": 60.15,
+      "percent_started": 18.05,
+      "recent_activity_note": "DROPPED by Torta pounders"
+    },
+    {
       "id": 4870653,
       "name": "KC Concepcion",
       "pos": "WR",
-      "proj_value": -7.18,
-      "percent_owned": 70.83,
-      "percent_started": 27.91,
-      "recent_activity_note": null
-    },
-    {
-      "id": 4576297,
-      "name": "AJ Barner",
-      "pos": "TE",
-      "proj_value": -7.83,
-      "percent_owned": 9.72,
-      "percent_started": 2.24,
+      "proj_value": -7.61,
+      "percent_owned": 71.04,
+      "percent_started": 28.39,
       "recent_activity_note": null
     },
     {
@@ -407,9 +399,18 @@
       "name": "Omarion Hampton",
       "pos": "RB",
       "proj_value": -7.99,
-      "percent_owned": 91.9,
-      "percent_started": 60.53,
+      "percent_owned": 91.91,
+      "percent_started": 60.66,
       "recent_activity_note": "DROPPED by Epstein Elementary"
+    },
+    {
+      "id": 4576297,
+      "name": "AJ Barner",
+      "pos": "TE",
+      "proj_value": -8.0,
+      "percent_owned": 9.75,
+      "percent_started": 2.26,
+      "recent_activity_note": null
     },
     {
       "id": 3117256,
@@ -417,7 +418,7 @@
       "pos": "TE",
       "proj_value": -8.38,
       "percent_owned": 29.28,
-      "percent_started": 9.57,
+      "percent_started": 9.6,
       "recent_activity_note": null
     }
   ]
