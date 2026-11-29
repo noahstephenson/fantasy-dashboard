@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:41:16.167630+00:00",
+  "generated_at": "2026-11-29T01:04:21.106866+00:00",
   "week": 12,
   "team_name": "EDP445 Daddy",
   "matchup": {
@@ -299,8 +299,8 @@
       "name": "Deshaun Watson",
       "pos": "QB",
       "proj_value": 1.91,
-      "percent_owned": 47.92,
-      "percent_started": 35.82,
+      "percent_owned": 48.73,
+      "percent_started": 36.74,
       "recent_activity_note": null
     },
     {
@@ -308,8 +308,8 @@
       "name": "Kirk Cousins",
       "pos": "QB",
       "proj_value": 0.0,
-      "percent_owned": 72.62,
-      "percent_started": 42.0,
+      "percent_owned": 72.85,
+      "percent_started": 42.43,
       "recent_activity_note": null
     },
     {
@@ -325,45 +325,36 @@
       "id": 3916433,
       "name": "Jakobi Meyers",
       "pos": "WR",
-      "proj_value": -1.29,
-      "percent_owned": 78.19,
-      "percent_started": 35.0,
+      "proj_value": -1.77,
+      "percent_owned": 78.59,
+      "percent_started": 35.84,
       "recent_activity_note": null
     },
     {
       "id": 5081432,
       "name": "Antonio Williams",
       "pos": "WR",
-      "proj_value": -2.52,
-      "percent_owned": 57.08,
-      "percent_started": 27.33,
+      "proj_value": -3.0,
+      "percent_owned": 57.25,
+      "percent_started": 27.61,
       "recent_activity_note": null
     },
     {
       "id": 4433970,
       "name": "J.J. McCarthy",
       "pos": "QB",
-      "proj_value": -4.11,
-      "percent_owned": 33.6,
-      "percent_started": 19.85,
+      "proj_value": -4.13,
+      "percent_owned": 34.04,
+      "percent_started": 20.35,
       "recent_activity_note": null
-    },
-    {
-      "id": 4372016,
-      "name": "Jaylen Waddle",
-      "pos": "WR",
-      "proj_value": -5.85,
-      "percent_owned": 84.75,
-      "percent_started": 30.89,
-      "recent_activity_note": "DROPPED by EDPs Cupcake"
     },
     {
       "id": 4360689,
       "name": "Tyler Shough",
       "pos": "QB",
       "proj_value": -5.87,
-      "percent_owned": 60.25,
-      "percent_started": 17.96,
+      "percent_owned": 60.19,
+      "percent_started": 18.01,
       "recent_activity_note": "DROPPED by Torta pounders"
     },
     {
@@ -371,9 +362,18 @@
       "name": "Brenton Strange",
       "pos": "TE",
       "proj_value": -5.89,
-      "percent_owned": 53.77,
-      "percent_started": 23.64,
+      "percent_owned": 53.87,
+      "percent_started": 23.74,
       "recent_activity_note": null
+    },
+    {
+      "id": 4372016,
+      "name": "Jaylen Waddle",
+      "pos": "WR",
+      "proj_value": -6.33,
+      "percent_owned": 84.75,
+      "percent_started": 30.89,
+      "recent_activity_note": "DROPPED by EDPs Cupcake"
     },
     {
       "id": 3116407,
@@ -388,9 +388,9 @@
       "id": 4870653,
       "name": "KC Concepcion",
       "pos": "WR",
-      "proj_value": -6.7,
-      "percent_owned": 70.6,
-      "percent_started": 27.38,
+      "proj_value": -7.18,
+      "percent_owned": 70.83,
+      "percent_started": 27.91,
       "recent_activity_note": null
     },
     {
@@ -398,8 +398,8 @@
       "name": "AJ Barner",
       "pos": "TE",
       "proj_value": -7.83,
-      "percent_owned": 9.69,
-      "percent_started": 2.22,
+      "percent_owned": 9.72,
+      "percent_started": 2.24,
       "recent_activity_note": null
     },
     {
@@ -407,8 +407,8 @@
       "name": "Omarion Hampton",
       "pos": "RB",
       "proj_value": -7.99,
-      "percent_owned": 91.92,
-      "percent_started": 60.48,
+      "percent_owned": 91.9,
+      "percent_started": 60.53,
       "recent_activity_note": "DROPPED by Epstein Elementary"
     },
     {
@@ -417,7 +417,7 @@
       "pos": "TE",
       "proj_value": -8.38,
       "percent_owned": 29.28,
-      "percent_started": 9.54,
+      "percent_started": 9.57,
       "recent_activity_note": null
     }
   ]
