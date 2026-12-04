@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:56:01.549577+00:00",
+  "generated_at": "2026-12-04T10:08:12.359511+00:00",
   "week": 13,
   "team_name": "EDP445 Daddy",
   "matchup": {
@@ -195,20 +195,6 @@
         "total_points": 0
       },
       {
-        "id": 4696981,
-        "name": "Cam Skattebo",
-        "pos": "RB",
-        "pro_team": "NYG",
-        "bye": null,
-        "proj_pts": 0,
-        "proj_week_pts": 11.32,
-        "lineup_slot": "BE",
-        "injury_status": "QUESTIONABLE",
-        "percent_owned": -1,
-        "percent_started": -1,
-        "total_points": 0
-      },
-      {
         "id": 4569618,
         "name": "Garrett Wilson",
         "pos": "WR",
@@ -232,6 +218,20 @@
         "proj_week_pts": 0,
         "lineup_slot": "IR",
         "injury_status": "INJURY_RESERVE",
+        "percent_owned": -1,
+        "percent_started": -1,
+        "total_points": 0
+      },
+      {
+        "id": 4696981,
+        "name": "Cam Skattebo",
+        "pos": "RB",
+        "pro_team": "NYG",
+        "bye": null,
+        "proj_pts": 0,
+        "proj_week_pts": 0,
+        "lineup_slot": "BE",
+        "injury_status": "QUESTIONABLE",
         "percent_owned": -1,
         "percent_started": -1,
         "total_points": 0
@@ -286,39 +286,30 @@
   },
   "waiver_targets": [
     {
-      "id": 4262921,
-      "name": "Justin Jefferson",
-      "pos": "WR",
-      "proj_value": 38.56,
-      "percent_owned": 99.84,
-      "percent_started": 97.28,
-      "recent_activity_note": "DROPPED by Diddy vein "
-    },
-    {
-      "id": 3916148,
-      "name": "Tony Pollard",
-      "pos": "RB",
-      "proj_value": 27.31,
-      "percent_owned": 94.13,
-      "percent_started": 77.12,
-      "recent_activity_note": null
+      "id": 4432577,
+      "name": "C.J. Stroud",
+      "pos": "QB",
+      "proj_value": 22.26,
+      "percent_owned": 89.35,
+      "percent_started": 52.32,
+      "recent_activity_note": "DROPPED by Epstein Elementary"
     },
     {
       "id": 4360635,
       "name": "Chig Okonkwo",
       "pos": "TE",
       "proj_value": 3.04,
-      "percent_owned": 68.38,
-      "percent_started": 48.89,
+      "percent_owned": 70.14,
+      "percent_started": 51.07,
       "recent_activity_note": null
     },
     {
       "id": 4433970,
       "name": "J.J. McCarthy",
       "pos": "QB",
-      "proj_value": 1.59,
-      "percent_owned": 32.44,
-      "percent_started": 16.01,
+      "proj_value": 1.83,
+      "percent_owned": 32.07,
+      "percent_started": 14.87,
       "recent_activity_note": null
     },
     {
@@ -326,8 +317,8 @@
       "name": "Omarion Hampton",
       "pos": "RB",
       "proj_value": 1.04,
-      "percent_owned": 92.38,
-      "percent_started": 66.51,
+      "percent_owned": 92.59,
+      "percent_started": 68.22,
       "recent_activity_note": null
     },
     {
@@ -335,8 +326,8 @@
       "name": "Cam Ward",
       "pos": "QB",
       "proj_value": 0.0,
-      "percent_owned": 38.51,
-      "percent_started": 19.74,
+      "percent_owned": 39.89,
+      "percent_started": 21.04,
       "recent_activity_note": null
     },
     {
@@ -344,17 +335,8 @@
       "name": "AJ Barner",
       "pos": "TE",
       "proj_value": 0.0,
-      "percent_owned": 32.15,
-      "percent_started": 23.32,
-      "recent_activity_note": null
-    },
-    {
-      "id": 4430539,
-      "name": "Brenton Strange",
-      "pos": "TE",
-      "proj_value": -0.48,
-      "percent_owned": 53.57,
-      "percent_started": 25.94,
+      "percent_owned": 39.28,
+      "percent_started": 31.37,
       "recent_activity_note": null
     },
     {
@@ -362,17 +344,8 @@
       "name": "Dalton Kincaid",
       "pos": "TE",
       "proj_value": -1.45,
-      "percent_owned": 75.12,
-      "percent_started": 27.03,
-      "recent_activity_note": null
-    },
-    {
-      "id": 3916433,
-      "name": "Jakobi Meyers",
-      "pos": "WR",
-      "proj_value": -2.06,
-      "percent_owned": 81.73,
-      "percent_started": 43.03,
+      "percent_owned": 75.27,
+      "percent_started": 30.0,
       "recent_activity_note": null
     },
     {
@@ -380,8 +353,17 @@
       "name": "Greg Dulcich",
       "pos": "TE",
       "proj_value": -2.16,
-      "percent_owned": 7.46,
-      "percent_started": 5.03,
+      "percent_owned": 7.8,
+      "percent_started": 5.47,
+      "recent_activity_note": null
+    },
+    {
+      "id": 3916433,
+      "name": "Jakobi Meyers",
+      "pos": "WR",
+      "proj_value": -2.17,
+      "percent_owned": 81.88,
+      "percent_started": 43.72,
       "recent_activity_note": null
     },
     {
@@ -389,17 +371,17 @@
       "name": "Cade Otton",
       "pos": "TE",
       "proj_value": -2.36,
-      "percent_owned": 9.07,
-      "percent_started": 5.9,
+      "percent_owned": 11.46,
+      "percent_started": 8.35,
       "recent_activity_note": null
     },
     {
       "id": 3117256,
       "name": "Dalton Schultz",
       "pos": "TE",
-      "proj_value": -2.95,
-      "percent_owned": 30.2,
-      "percent_started": 12.67,
+      "proj_value": -2.93,
+      "percent_owned": 30.26,
+      "percent_started": 13.42,
       "recent_activity_note": null
     },
     {
@@ -407,8 +389,8 @@
       "name": "Eli Raridon",
       "pos": "TE",
       "proj_value": -3.96,
-      "percent_owned": 3.55,
-      "percent_started": 1.58,
+      "percent_owned": 3.72,
+      "percent_started": 2.01,
       "recent_activity_note": null
     },
     {
@@ -416,8 +398,26 @@
       "name": "Kirk Cousins",
       "pos": "QB",
       "proj_value": -4.9,
-      "percent_owned": 70.39,
-      "percent_started": 35.26,
+      "percent_owned": 69.98,
+      "percent_started": 33.54,
+      "recent_activity_note": null
+    },
+    {
+      "id": 3116407,
+      "name": "Mason Rudolph",
+      "pos": "QB",
+      "proj_value": -6.6,
+      "percent_owned": 3.29,
+      "percent_started": 1.74,
+      "recent_activity_note": null
+    },
+    {
+      "id": 3052587,
+      "name": "Baker Mayfield",
+      "pos": "QB",
+      "proj_value": -7.2,
+      "percent_owned": 27.43,
+      "percent_started": 11.53,
       "recent_activity_note": null
     }
   ]
