@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T20:28:20.710042+00:00",
+  "generated_at": "2026-12-05T06:38:29.986452+00:00",
   "week": 13,
   "team_name": "EDP445 Daddy",
   "matchup": {
     "opponent_name": "Diddy vein ",
     "my_score": 0.0,
     "opp_score": 0.0,
-    "my_projected": 128.15,
-    "opp_projected": 104.31
+    "my_projected": 128.43,
+    "opp_projected": 104.32
   },
   "lineup": {
     "recommended_starters": [
@@ -37,7 +37,7 @@
           "pro_team": "ATL",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 21.22,
+          "proj_week_pts": 21.31,
           "lineup_slot": "RB",
           "injury_status": "ACTIVE",
           "percent_owned": -1,
@@ -71,7 +71,7 @@
           "pro_team": "ATL",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 14.86,
+          "proj_week_pts": 15.21,
           "lineup_slot": "WR",
           "injury_status": "ACTIVE",
           "percent_owned": -1,
@@ -82,15 +82,15 @@
       {
         "slot": "WR",
         "player": {
-          "id": 4361370,
-          "name": "Chris Olave",
+          "id": 4248528,
+          "name": "Christian Watson",
           "pos": "WR",
-          "pro_team": "NO",
+          "pro_team": "GB",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 14.01,
-          "lineup_slot": "RB/WR/TE",
-          "injury_status": "ACTIVE",
+          "proj_week_pts": 14.69,
+          "lineup_slot": "BE",
+          "injury_status": "QUESTIONABLE",
           "percent_owned": -1,
           "percent_started": -1,
           "total_points": 0
@@ -150,15 +150,15 @@
       {
         "slot": "RB/WR/TE",
         "player": {
-          "id": 4248528,
-          "name": "Christian Watson",
+          "id": 4361370,
+          "name": "Chris Olave",
           "pos": "WR",
-          "pro_team": "GB",
+          "pro_team": "NO",
           "bye": null,
           "proj_pts": 0,
           "proj_week_pts": 14.01,
-          "lineup_slot": "BE",
-          "injury_status": "QUESTIONABLE",
+          "lineup_slot": "RB/WR/TE",
+          "injury_status": "ACTIVE",
           "percent_owned": -1,
           "percent_started": -1,
           "total_points": 0
@@ -173,7 +173,7 @@
         "pro_team": "SF",
         "bye": null,
         "proj_pts": 0,
-        "proj_week_pts": 20.41,
+        "proj_week_pts": 20.43,
         "lineup_slot": "BE",
         "injury_status": "QUESTIONABLE",
         "percent_owned": -1,
@@ -187,7 +187,7 @@
         "pro_team": "WSH",
         "bye": null,
         "proj_pts": 0,
-        "proj_week_pts": 13.7,
+        "proj_week_pts": 13.52,
         "lineup_slot": "WR",
         "injury_status": "ACTIVE",
         "percent_owned": -1,
@@ -231,7 +231,7 @@
         "proj_pts": 0,
         "proj_week_pts": 0,
         "lineup_slot": "BE",
-        "injury_status": "QUESTIONABLE",
+        "injury_status": "OUT",
         "percent_owned": -1,
         "percent_started": -1,
         "total_points": 0
@@ -245,7 +245,7 @@
         "proj_pts": 0,
         "proj_week_pts": 0,
         "lineup_slot": "BE",
-        "injury_status": "QUESTIONABLE",
+        "injury_status": "OUT",
         "percent_owned": -1,
         "percent_started": -1,
         "total_points": 0
@@ -280,45 +280,45 @@
       }
     ],
     "reasoning": [
-      "Start Christian Watson (WR) in RB/WR/TE -- 14.0 proj pts, currently on bench."
+      "Start Christian Watson (WR) in WR -- 14.7 proj pts, currently on bench."
     ],
-    "projected_total": 128.47
+    "projected_total": 129.59
   },
   "waiver_targets": [
     {
       "id": 4432577,
       "name": "C.J. Stroud",
       "pos": "QB",
-      "proj_value": 20.83,
-      "percent_owned": 89.26,
-      "percent_started": 51.97,
+      "proj_value": 20.84,
+      "percent_owned": 89.21,
+      "percent_started": 51.65,
       "recent_activity_note": "DROPPED by Epstein Elementary"
     },
     {
       "id": 4360635,
       "name": "Chig Okonkwo",
       "pos": "TE",
-      "proj_value": 3.04,
-      "percent_owned": 70.27,
-      "percent_started": 51.3,
+      "proj_value": 2.49,
+      "percent_owned": 70.44,
+      "percent_started": 51.57,
       "recent_activity_note": null
     },
     {
       "id": 4685382,
       "name": "Omarion Hampton",
       "pos": "RB",
-      "proj_value": 1.04,
-      "percent_owned": 92.6,
-      "percent_started": 68.42,
+      "proj_value": 1.18,
+      "percent_owned": 92.64,
+      "percent_started": 68.69,
       "recent_activity_note": null
     },
     {
       "id": 4433970,
       "name": "J.J. McCarthy",
       "pos": "QB",
-      "proj_value": 0.33,
-      "percent_owned": 31.97,
-      "percent_started": 14.72,
+      "proj_value": 0.34,
+      "percent_owned": 31.86,
+      "percent_started": 14.58,
       "recent_activity_note": null
     },
     {
@@ -326,98 +326,98 @@
       "name": "Cam Ward",
       "pos": "QB",
       "proj_value": 0.0,
-      "percent_owned": 40.03,
-      "percent_started": 21.1,
+      "percent_owned": 40.37,
+      "percent_started": 21.23,
       "recent_activity_note": null
     },
     {
       "id": 4576297,
       "name": "AJ Barner",
       "pos": "TE",
-      "proj_value": 0.0,
-      "percent_owned": 40.25,
-      "percent_started": 32.38,
+      "proj_value": -0.18,
+      "percent_owned": 41.72,
+      "percent_started": 33.93,
       "recent_activity_note": null
     },
     {
       "id": 4385690,
       "name": "Dalton Kincaid",
       "pos": "TE",
-      "proj_value": -1.44,
-      "percent_owned": 75.24,
-      "percent_started": 30.28,
+      "proj_value": -1.61,
+      "percent_owned": 75.22,
+      "percent_started": 30.67,
       "recent_activity_note": null
     },
     {
       "id": 3117256,
       "name": "Dalton Schultz",
       "pos": "TE",
-      "proj_value": -1.85,
-      "percent_owned": 30.28,
-      "percent_started": 13.54,
+      "proj_value": -2.02,
+      "percent_owned": 30.76,
+      "percent_started": 14.18,
       "recent_activity_note": null
     },
     {
       "id": 3916433,
       "name": "Jakobi Meyers",
       "pos": "WR",
-      "proj_value": -2.17,
-      "percent_owned": 81.84,
-      "percent_started": 43.71,
-      "recent_activity_note": null
-    },
-    {
-      "id": 4367209,
-      "name": "Greg Dulcich",
-      "pos": "TE",
-      "proj_value": -2.24,
-      "percent_owned": 7.84,
-      "percent_started": 5.52,
+      "proj_value": -2.08,
+      "percent_owned": 82.04,
+      "percent_started": 44.41,
       "recent_activity_note": null
     },
     {
       "id": 4243331,
       "name": "Cade Otton",
       "pos": "TE",
-      "proj_value": -2.36,
-      "percent_owned": 11.84,
-      "percent_started": 8.72,
+      "proj_value": -2.31,
+      "percent_owned": 12.48,
+      "percent_started": 9.34,
+      "recent_activity_note": null
+    },
+    {
+      "id": 4367209,
+      "name": "Greg Dulcich",
+      "pos": "TE",
+      "proj_value": -2.41,
+      "percent_owned": 8.18,
+      "percent_started": 5.89,
       "recent_activity_note": null
     },
     {
       "id": 4831959,
       "name": "Eli Raridon",
       "pos": "TE",
-      "proj_value": -3.96,
-      "percent_owned": 3.75,
-      "percent_started": 2.06,
+      "proj_value": -4.13,
+      "percent_owned": 3.77,
+      "percent_started": 2.11,
       "recent_activity_note": null
     },
     {
       "id": 14880,
       "name": "Kirk Cousins",
       "pos": "QB",
-      "proj_value": -6.33,
-      "percent_owned": 69.83,
-      "percent_started": 33.3,
+      "proj_value": -6.32,
+      "percent_owned": 69.68,
+      "percent_started": 33.1,
       "recent_activity_note": null
     },
     {
       "id": 4682648,
       "name": "Malachi Fields",
       "pos": "WR",
-      "proj_value": -7.7,
-      "percent_owned": 41.26,
-      "percent_started": 19.7,
+      "proj_value": -7.61,
+      "percent_owned": 45.25,
+      "percent_started": 24.33,
       "recent_activity_note": null
     },
     {
       "id": 4870653,
       "name": "KC Concepcion",
       "pos": "WR",
-      "proj_value": -7.71,
-      "percent_owned": 72.03,
-      "percent_started": 28.26,
+      "proj_value": -7.62,
+      "percent_owned": 72.08,
+      "percent_started": 28.88,
       "recent_activity_note": null
     }
   ]
