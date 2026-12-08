@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-08T10:13:36.888715+00:00",
+  "generated_at": "2026-12-08T23:16:04.142631+00:00",
   "week": 14,
   "team_name": "EDP445 Daddy",
   "matchup": {
     "opponent_name": "Epstein Elementary",
     "my_score": 0.0,
     "opp_score": 0.0,
-    "my_projected": 115.71,
-    "opp_projected": 129.92
+    "my_projected": 119.21,
+    "opp_projected": 130.14
   },
   "lineup": {
     "recommended_starters": [
@@ -20,7 +20,7 @@
           "pro_team": "SF",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 20.01,
+          "proj_week_pts": 20.0,
           "lineup_slot": "BE",
           "injury_status": "ACTIVE",
           "percent_owned": -1,
@@ -37,7 +37,7 @@
           "pro_team": "ATL",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 17.92,
+          "proj_week_pts": 17.96,
           "lineup_slot": "RB",
           "injury_status": "ACTIVE",
           "percent_owned": -1,
@@ -54,7 +54,7 @@
           "pro_team": "SEA",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 14.02,
+          "proj_week_pts": 17.49,
           "lineup_slot": "RB",
           "injury_status": "ACTIVE",
           "percent_owned": -1,
@@ -189,7 +189,7 @@
         "proj_pts": 0,
         "proj_week_pts": 13.41,
         "lineup_slot": "BE",
-        "injury_status": "OUT",
+        "injury_status": "QUESTIONABLE",
         "percent_owned": -1,
         "percent_started": -1,
         "total_points": 0
@@ -257,9 +257,9 @@
         "pro_team": "NYG",
         "bye": null,
         "proj_pts": 0,
-        "proj_week_pts": 8.71,
+        "proj_week_pts": 8.47,
         "lineup_slot": "BE",
-        "injury_status": "OUT",
+        "injury_status": "QUESTIONABLE",
         "percent_owned": -1,
         "percent_started": -1,
         "total_points": 0
@@ -283,25 +283,25 @@
       "Start Brock Purdy (QB) in QB -- 20.0 proj pts, currently on bench.",
       "Start Christian Watson (WR) in WR -- 14.3 proj pts, currently on bench."
     ],
-    "projected_total": 121.74
+    "projected_total": 125.24
   },
   "waiver_targets": [
     {
       "id": 4432577,
       "name": "C.J. Stroud",
       "pos": "QB",
-      "proj_value": 13.77,
-      "percent_owned": 88.57,
-      "percent_started": 48.64,
+      "proj_value": 13.78,
+      "percent_owned": 88.63,
+      "percent_started": 54.56,
       "recent_activity_note": "DROPPED by Epstein Elementary"
     },
     {
       "id": 4360635,
       "name": "Chig Okonkwo",
       "pos": "TE",
-      "proj_value": 2.7,
-      "percent_owned": 70.23,
-      "percent_started": 50.0,
+      "proj_value": 1.87,
+      "percent_owned": 70.01,
+      "percent_started": 45.93,
       "recent_activity_note": null
     },
     {
@@ -309,116 +309,116 @@
       "name": "Cam Ward",
       "pos": "QB",
       "proj_value": 1.42,
-      "percent_owned": 40.54,
-      "percent_started": 20.1,
+      "percent_owned": 41.13,
+      "percent_started": 23.95,
       "recent_activity_note": null
     },
     {
       "id": 4576297,
       "name": "AJ Barner",
       "pos": "TE",
-      "proj_value": -0.77,
-      "percent_owned": 48.47,
-      "percent_started": 40.94,
-      "recent_activity_note": null
-    },
-    {
-      "id": 4430539,
-      "name": "Brenton Strange",
-      "pos": "TE",
-      "proj_value": -1.71,
-      "percent_owned": 44.68,
-      "percent_started": 7.12,
-      "recent_activity_note": null
-    },
-    {
-      "id": 4385690,
-      "name": "Dalton Kincaid",
-      "pos": "TE",
-      "proj_value": -1.98,
-      "percent_owned": 75.24,
-      "percent_started": 32.55,
-      "recent_activity_note": null
-    },
-    {
-      "id": 4433970,
-      "name": "J.J. McCarthy",
-      "pos": "QB",
-      "proj_value": -3.08,
-      "percent_owned": 31.54,
-      "percent_started": 13.72,
-      "recent_activity_note": null
-    },
-    {
-      "id": 4243331,
-      "name": "Cade Otton",
-      "pos": "TE",
-      "proj_value": -3.24,
-      "percent_owned": 15.85,
-      "percent_started": 12.58,
-      "recent_activity_note": null
-    },
-    {
-      "id": 3121023,
-      "name": "Dallas Goedert",
-      "pos": "TE",
-      "proj_value": -3.58,
-      "percent_owned": 62.19,
-      "percent_started": 9.06,
+      "proj_value": 0.0,
+      "percent_owned": 48.69,
+      "percent_started": 37.97,
       "recent_activity_note": null
     },
     {
       "id": 4870653,
       "name": "KC Concepcion",
       "pos": "WR",
-      "proj_value": -3.6,
-      "percent_owned": 72.03,
-      "percent_started": 28.86,
+      "proj_value": -2.31,
+      "percent_owned": 72.33,
+      "percent_started": 32.34,
       "recent_activity_note": null
     },
     {
-      "id": 4367209,
-      "name": "Greg Dulcich",
+      "id": 4430539,
+      "name": "Brenton Strange",
       "pos": "TE",
-      "proj_value": -3.66,
-      "percent_owned": 10.75,
-      "percent_started": 8.41,
+      "proj_value": -2.58,
+      "percent_owned": 44.77,
+      "percent_started": 7.98,
       "recent_activity_note": null
     },
     {
-      "id": 4685382,
-      "name": "Omarion Hampton",
-      "pos": "RB",
-      "proj_value": -3.82,
-      "percent_owned": 92.58,
-      "percent_started": 69.56,
+      "id": 4433970,
+      "name": "J.J. McCarthy",
+      "pos": "QB",
+      "proj_value": -2.76,
+      "percent_owned": 31.81,
+      "percent_started": 13.12,
+      "recent_activity_note": null
+    },
+    {
+      "id": 4385690,
+      "name": "Dalton Kincaid",
+      "pos": "TE",
+      "proj_value": -2.89,
+      "percent_owned": 75.4,
+      "percent_started": 33.35,
       "recent_activity_note": null
     },
     {
       "id": 4869645,
       "name": "Caleb Douglas",
       "pos": "WR",
-      "proj_value": -5.24,
-      "percent_owned": 36.55,
-      "percent_started": 12.32,
+      "proj_value": -3.94,
+      "percent_owned": 37.04,
+      "percent_started": 13.2,
       "recent_activity_note": null
     },
     {
-      "id": 2576925,
-      "name": "Darren Waller",
+      "id": 4243331,
+      "name": "Cade Otton",
       "pos": "TE",
-      "proj_value": -5.44,
-      "percent_owned": 20.6,
-      "percent_started": 8.49,
+      "proj_value": -4.14,
+      "percent_owned": 15.98,
+      "percent_started": 11.64,
+      "recent_activity_note": null
+    },
+    {
+      "id": 3121023,
+      "name": "Dallas Goedert",
+      "pos": "TE",
+      "proj_value": -4.35,
+      "percent_owned": 62.1,
+      "percent_started": 9.99,
+      "recent_activity_note": null
+    },
+    {
+      "id": 4367209,
+      "name": "Greg Dulcich",
+      "pos": "TE",
+      "proj_value": -4.57,
+      "percent_owned": 10.59,
+      "percent_started": 6.87,
       "recent_activity_note": null
     },
     {
       "id": 4429084,
       "name": "Anthony Richardson Sr.",
       "pos": "QB",
-      "proj_value": -6.07,
-      "percent_owned": 4.52,
-      "percent_started": 0.13,
+      "proj_value": -6.06,
+      "percent_owned": 4.73,
+      "percent_started": 1.05,
+      "recent_activity_note": null
+    },
+    {
+      "id": 14880,
+      "name": "Kirk Cousins",
+      "pos": "QB",
+      "proj_value": -6.24,
+      "percent_owned": 69.42,
+      "percent_started": 33.3,
+      "recent_activity_note": null
+    },
+    {
+      "id": 2576925,
+      "name": "Darren Waller",
+      "pos": "TE",
+      "proj_value": -6.24,
+      "percent_owned": 20.83,
+      "percent_started": 8.89,
       "recent_activity_note": null
     }
   ]
