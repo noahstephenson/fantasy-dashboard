@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:09:20.132424+00:00",
+  "generated_at": "2026-12-16T22:56:31.766554+00:00",
   "week": 15,
   "team_name": "EDP445 Daddy",
   "matchup": {
@@ -291,8 +291,8 @@
       "name": "C.J. Stroud",
       "pos": "QB",
       "proj_value": 7.09,
-      "percent_owned": 88.75,
-      "percent_started": 53.99,
+      "percent_owned": 88.18,
+      "percent_started": 50.47,
       "recent_activity_note": "DROPPED by Epstein Elementary"
     },
     {
@@ -300,8 +300,8 @@
       "name": "Cam Ward",
       "pos": "QB",
       "proj_value": 2.25,
-      "percent_owned": 56.66,
-      "percent_started": 37.97,
+      "percent_owned": 57.58,
+      "percent_started": 38.75,
       "recent_activity_note": null
     },
     {
@@ -309,8 +309,8 @@
       "name": "Cade Otton",
       "pos": "TE",
       "proj_value": 0.23,
-      "percent_owned": 38.6,
-      "percent_started": 23.64,
+      "percent_owned": 41.46,
+      "percent_started": 26.41,
       "recent_activity_note": null
     },
     {
@@ -318,8 +318,8 @@
       "name": "Chig Okonkwo",
       "pos": "TE",
       "proj_value": 0.0,
-      "percent_owned": 60.49,
-      "percent_started": 34.17,
+      "percent_owned": 59.81,
+      "percent_started": 33.59,
       "recent_activity_note": null
     },
     {
@@ -327,8 +327,8 @@
       "name": "Fernando Mendoza",
       "pos": "QB",
       "proj_value": -1.41,
-      "percent_owned": 41.92,
-      "percent_started": 17.69,
+      "percent_owned": 40.45,
+      "percent_started": 15.57,
       "recent_activity_note": "DROPPED by Gaza Goyim"
     },
     {
@@ -336,8 +336,8 @@
       "name": "KC Concepcion",
       "pos": "WR",
       "proj_value": -2.07,
-      "percent_owned": 78.05,
-      "percent_started": 39.97,
+      "percent_owned": 78.23,
+      "percent_started": 39.88,
       "recent_activity_note": null
     },
     {
@@ -345,8 +345,8 @@
       "name": "Baker Mayfield",
       "pos": "QB",
       "proj_value": -2.72,
-      "percent_owned": 33.01,
-      "percent_started": 13.22,
+      "percent_owned": 34.43,
+      "percent_started": 14.83,
       "recent_activity_note": null
     },
     {
@@ -354,8 +354,8 @@
       "name": "J.J. McCarthy",
       "pos": "QB",
       "proj_value": -2.89,
-      "percent_owned": 26.63,
-      "percent_started": 8.06,
+      "percent_owned": 26.34,
+      "percent_started": 7.89,
       "recent_activity_note": null
     },
     {
@@ -363,8 +363,8 @@
       "name": "Shedeur Sanders",
       "pos": "QB",
       "proj_value": -3.71,
-      "percent_owned": 27.71,
-      "percent_started": 14.37,
+      "percent_owned": 27.86,
+      "percent_started": 14.02,
       "recent_activity_note": null
     },
     {
@@ -372,8 +372,8 @@
       "name": "AJ Barner",
       "pos": "TE",
       "proj_value": -3.75,
-      "percent_owned": 58.64,
-      "percent_started": 35.99,
+      "percent_owned": 57.28,
+      "percent_started": 33.85,
       "recent_activity_note": null
     },
     {
@@ -381,8 +381,8 @@
       "name": "Dalton Kincaid",
       "pos": "TE",
       "proj_value": -3.89,
-      "percent_owned": 77.35,
-      "percent_started": 34.38,
+      "percent_owned": 77.1,
+      "percent_started": 33.64,
       "recent_activity_note": null
     },
     {
@@ -390,8 +390,8 @@
       "name": "Anthony Richardson Sr.",
       "pos": "QB",
       "proj_value": -4.86,
-      "percent_owned": 33.54,
-      "percent_started": 17.35,
+      "percent_owned": 38.87,
+      "percent_started": 24.96,
       "recent_activity_note": null
     },
     {
@@ -399,8 +399,8 @@
       "name": "Dallas Goedert",
       "pos": "TE",
       "proj_value": -6.02,
-      "percent_owned": 57.29,
-      "percent_started": 9.52,
+      "percent_owned": 56.85,
+      "percent_started": 9.46,
       "recent_activity_note": null
     },
     {
@@ -408,8 +408,8 @@
       "name": "Caleb Douglas",
       "pos": "WR",
       "proj_value": -6.19,
-      "percent_owned": 40.3,
-      "percent_started": 13.17,
+      "percent_owned": 40.06,
+      "percent_started": 12.57,
       "recent_activity_note": null
     },
     {
@@ -417,8 +417,8 @@
       "name": "Jakobi Meyers",
       "pos": "WR",
       "proj_value": -6.68,
-      "percent_owned": 81.68,
-      "percent_started": 30.91,
+      "percent_owned": 81.61,
+      "percent_started": 30.08,
       "recent_activity_note": null
     }
   ]
