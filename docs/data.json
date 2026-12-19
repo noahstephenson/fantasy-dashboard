@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T04:22:01.848630+00:00",
+  "generated_at": "2026-12-19T13:54:50.105416+00:00",
   "week": 15,
   "team_name": "EDP445 Daddy",
   "matchup": {
     "opponent_name": "Torta pounders",
     "my_score": 22.58,
     "opp_score": 9.5,
-    "my_projected": 131.04,
-    "opp_projected": 133.49
+    "my_projected": 131.05,
+    "opp_projected": 134.42
   },
   "lineup": {
     "recommended_starters": [
@@ -88,7 +88,7 @@
           "pro_team": "ATL",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 15.15,
+          "proj_week_pts": 15.16,
           "lineup_slot": "WR",
           "injury_status": "ACTIVE",
           "percent_owned": -1,
@@ -105,7 +105,7 @@
           "pro_team": "DET",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 9.54,
+          "proj_week_pts": 9.55,
           "lineup_slot": "TE",
           "injury_status": "ACTIVE",
           "percent_owned": -1,
@@ -243,7 +243,7 @@
         "pro_team": "NYG",
         "bye": null,
         "proj_pts": 0,
-        "proj_week_pts": 9.93,
+        "proj_week_pts": 9.88,
         "lineup_slot": "BE",
         "injury_status": "ACTIVE",
         "percent_owned": -1,
@@ -283,7 +283,7 @@
       "Start Christian Watson (WR) in WR -- 16.6 proj pts, currently on bench.",
       "Start Bhayshul Tuten (RB) in RB/WR/TE -- 14.7 proj pts, currently on bench."
     ],
-    "projected_total": 134.84
+    "projected_total": 134.86
   },
   "waiver_targets": [
     {
@@ -291,17 +291,17 @@
       "name": "C.J. Stroud",
       "pos": "QB",
       "proj_value": 7.74,
-      "percent_owned": 87.11,
-      "percent_started": 42.46,
+      "percent_owned": 87.07,
+      "percent_started": 42.29,
       "recent_activity_note": "DROPPED by Epstein Elementary"
     },
     {
       "id": 4688380,
       "name": "Cam Ward",
       "pos": "QB",
-      "proj_value": 2.98,
-      "percent_owned": 60.52,
-      "percent_started": 41.07,
+      "proj_value": 2.99,
+      "percent_owned": 60.65,
+      "percent_started": 41.16,
       "recent_activity_note": null
     },
     {
@@ -309,8 +309,8 @@
       "name": "Cade Otton",
       "pos": "TE",
       "proj_value": 0.22,
-      "percent_owned": 49.14,
-      "percent_started": 32.15,
+      "percent_owned": 49.33,
+      "percent_started": 32.28,
       "recent_activity_note": null
     },
     {
@@ -318,8 +318,8 @@
       "name": "Chig Okonkwo",
       "pos": "TE",
       "proj_value": 0.0,
-      "percent_owned": 59.05,
-      "percent_started": 32.57,
+      "percent_owned": 58.99,
+      "percent_started": 32.49,
       "recent_activity_note": null
     },
     {
@@ -327,8 +327,8 @@
       "name": "KC Concepcion",
       "pos": "WR",
       "proj_value": -0.47,
-      "percent_owned": 79.33,
-      "percent_started": 42.61,
+      "percent_owned": 79.37,
+      "percent_started": 42.78,
       "recent_activity_note": null
     },
     {
@@ -336,8 +336,8 @@
       "name": "Fernando Mendoza",
       "pos": "QB",
       "proj_value": -0.68,
-      "percent_owned": 37.53,
-      "percent_started": 10.32,
+      "percent_owned": 37.42,
+      "percent_started": 10.23,
       "recent_activity_note": "DROPPED by Gaza Goyim"
     },
     {
@@ -345,16 +345,16 @@
       "name": "Baker Mayfield",
       "pos": "QB",
       "proj_value": -1.99,
-      "percent_owned": 38.29,
-      "percent_started": 19.03,
+      "percent_owned": 38.46,
+      "percent_started": 19.16,
       "recent_activity_note": null
     },
     {
       "id": 4433970,
       "name": "J.J. McCarthy",
       "pos": "QB",
-      "proj_value": -2.19,
-      "percent_owned": 25.68,
+      "proj_value": -2.2,
+      "percent_owned": 25.64,
       "percent_started": 7.58,
       "recent_activity_note": null
     },
@@ -363,8 +363,8 @@
       "name": "Shedeur Sanders",
       "pos": "QB",
       "proj_value": -2.89,
-      "percent_owned": 29.02,
-      "percent_started": 13.92,
+      "percent_owned": 29.08,
+      "percent_started": 13.95,
       "recent_activity_note": null
     },
     {
@@ -372,8 +372,8 @@
       "name": "AJ Barner",
       "pos": "TE",
       "proj_value": -3.76,
-      "percent_owned": 54.61,
-      "percent_started": 28.46,
+      "percent_owned": 54.46,
+      "percent_started": 28.27,
       "recent_activity_note": null
     },
     {
@@ -381,8 +381,8 @@
       "name": "Dalton Kincaid",
       "pos": "TE",
       "proj_value": -3.89,
-      "percent_owned": 76.79,
-      "percent_started": 31.89,
+      "percent_owned": 76.76,
+      "percent_started": 31.82,
       "recent_activity_note": null
     },
     {
@@ -390,8 +390,8 @@
       "name": "Anthony Richardson Sr.",
       "pos": "QB",
       "proj_value": -4.14,
-      "percent_owned": 51.01,
-      "percent_started": 38.74,
+      "percent_owned": 51.38,
+      "percent_started": 39.14,
       "recent_activity_note": null
     },
     {
@@ -399,7 +399,7 @@
       "name": "RJ Harvey",
       "pos": "RB",
       "proj_value": -5.6,
-      "percent_owned": 71.9,
+      "percent_owned": 71.92,
       "percent_started": 27.56,
       "recent_activity_note": null
     },
@@ -408,8 +408,8 @@
       "name": "Caleb Douglas",
       "pos": "WR",
       "proj_value": -6.2,
-      "percent_owned": 40.34,
-      "percent_started": 11.97,
+      "percent_owned": 40.38,
+      "percent_started": 11.99,
       "recent_activity_note": null
     },
     {
