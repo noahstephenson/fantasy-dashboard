@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T19:50:40.168530+00:00",
+  "generated_at": "2026-12-20T23:09:44.266657+00:00",
   "week": 15,
   "team_name": "EDP445 Daddy",
   "matchup": {
     "opponent_name": "Torta pounders",
-    "my_score": 66.28,
-    "opp_score": 84.66,
-    "my_projected": 103.65,
-    "opp_projected": 150.63
+    "my_score": 88.68,
+    "opp_score": 116.08,
+    "my_projected": 103.15,
+    "opp_projected": 139.0
   },
   "lineup": {
     "recommended_starters": [
@@ -54,9 +54,9 @@
           "pro_team": "ATL",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 18.91,
+          "proj_week_pts": 18.87,
           "lineup_slot": "RB",
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "percent_owned": -1,
           "percent_started": -1,
           "total_points": 0
@@ -88,9 +88,9 @@
           "pro_team": "ATL",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 15.06,
+          "proj_week_pts": 14.98,
           "lineup_slot": "WR",
-          "injury_status": "OUT",
+          "injury_status": "QUESTIONABLE",
           "percent_owned": -1,
           "percent_started": -1,
           "total_points": 0
@@ -156,7 +156,7 @@
           "pro_team": "JAX",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 14.7,
+          "proj_week_pts": 14.71,
           "lineup_slot": "BE",
           "injury_status": "ACTIVE",
           "percent_owned": -1,
@@ -283,7 +283,7 @@
       "Start Christian Watson (WR) in WR -- 16.6 proj pts, currently on bench.",
       "Start Bhayshul Tuten (RB) in RB/WR/TE -- 14.7 proj pts, currently on bench."
     ],
-    "projected_total": 134.32
+    "projected_total": 134.21
   },
   "waiver_targets": [
     {
@@ -308,9 +308,9 @@
       "id": 4243331,
       "name": "Cade Otton",
       "pos": "TE",
-      "proj_value": 0.16,
+      "proj_value": 0.19,
       "percent_owned": 50.58,
-      "percent_started": 33.22,
+      "percent_started": 33.21,
       "recent_activity_note": null
     },
     {
@@ -327,8 +327,8 @@
       "name": "Fernando Mendoza",
       "pos": "QB",
       "proj_value": -0.68,
-      "percent_owned": 36.65,
-      "percent_started": 9.1,
+      "percent_owned": 36.64,
+      "percent_started": 9.05,
       "recent_activity_note": "DROPPED by Gaza Goyim"
     },
     {
@@ -337,14 +337,14 @@
       "pos": "WR",
       "proj_value": -1.38,
       "percent_owned": 79.57,
-      "percent_started": 43.23,
+      "percent_started": 43.22,
       "recent_activity_note": null
     },
     {
       "id": 3052587,
       "name": "Baker Mayfield",
       "pos": "QB",
-      "proj_value": -2.02,
+      "proj_value": -2.1,
       "percent_owned": 39.81,
       "percent_started": 20.72,
       "recent_activity_note": null
@@ -364,7 +364,7 @@
       "pos": "QB",
       "proj_value": -2.89,
       "percent_owned": 29.62,
-      "percent_started": 14.21,
+      "percent_started": 14.2,
       "recent_activity_note": null
     },
     {
@@ -407,7 +407,7 @@
       "id": 4240391,
       "name": "Tommy DeVito",
       "pos": "QB",
-      "proj_value": -7.21,
+      "proj_value": -7.22,
       "percent_owned": 2.59,
       "percent_started": 0.65,
       "recent_activity_note": null
