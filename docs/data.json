@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T11:06:28.493970+00:00",
+  "generated_at": "2026-12-22T18:54:20.369786+00:00",
   "week": 16,
   "team_name": "EDP445 Daddy",
   "matchup": {
     "opponent_name": "Adolf ",
     "my_score": 0.0,
     "opp_score": 0.0,
-    "my_projected": 122.47,
-    "opp_projected": 112.72
+    "my_projected": 121.13,
+    "opp_projected": 112.95
   },
   "lineup": {
     "recommended_starters": [
@@ -20,7 +20,7 @@
           "pro_team": "SF",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 18.93,
+          "proj_week_pts": 19.19,
           "lineup_slot": "QB",
           "injury_status": "ACTIVE",
           "percent_owned": -1,
@@ -37,7 +37,7 @@
           "pro_team": "ATL",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 19.08,
+          "proj_week_pts": 18.61,
           "lineup_slot": "RB",
           "injury_status": "QUESTIONABLE",
           "percent_owned": -1,
@@ -71,7 +71,7 @@
           "pro_team": "GB",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 16.29,
+          "proj_week_pts": 16.3,
           "lineup_slot": "BE",
           "injury_status": "ACTIVE",
           "percent_owned": -1,
@@ -82,15 +82,15 @@
       {
         "slot": "WR",
         "player": {
-          "id": 4426502,
-          "name": "Drake London",
+          "id": 4361370,
+          "name": "Chris Olave",
           "pos": "WR",
-          "pro_team": "ATL",
+          "pro_team": "NO",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 15.64,
-          "lineup_slot": "WR",
-          "injury_status": "QUESTIONABLE",
+          "proj_week_pts": 15.45,
+          "lineup_slot": "RB/WR/TE",
+          "injury_status": "ACTIVE",
           "percent_owned": -1,
           "percent_started": -1,
           "total_points": 0
@@ -167,15 +167,15 @@
     ],
     "bench": [
       {
-        "id": 4361370,
-        "name": "Chris Olave",
+        "id": 4426502,
+        "name": "Drake London",
         "pos": "WR",
-        "pro_team": "NO",
+        "pro_team": "ATL",
         "bye": null,
         "proj_pts": 0,
-        "proj_week_pts": 15.45,
-        "lineup_slot": "RB/WR/TE",
-        "injury_status": "ACTIVE",
+        "proj_week_pts": 14.65,
+        "lineup_slot": "WR",
+        "injury_status": "QUESTIONABLE",
         "percent_owned": -1,
         "percent_started": -1,
         "total_points": 0
@@ -187,7 +187,7 @@
         "pro_team": "WSH",
         "bye": null,
         "proj_pts": 0,
-        "proj_week_pts": 13.67,
+        "proj_week_pts": 13.68,
         "lineup_slot": "BE",
         "injury_status": "ACTIVE",
         "percent_owned": -1,
@@ -201,7 +201,7 @@
         "pro_team": "NYJ",
         "bye": null,
         "proj_pts": 0,
-        "proj_week_pts": 12.66,
+        "proj_week_pts": 12.53,
         "lineup_slot": "WR",
         "injury_status": "ACTIVE",
         "percent_owned": -1,
@@ -243,7 +243,7 @@
         "pro_team": "NYJ",
         "bye": null,
         "proj_pts": 0,
-        "proj_week_pts": 11.56,
+        "proj_week_pts": 11.54,
         "lineup_slot": "BE",
         "injury_status": "ACTIVE",
         "percent_owned": -1,
@@ -283,16 +283,16 @@
       "Start Bhayshul Tuten (RB) in RB -- 18.2 proj pts, currently on bench.",
       "Start Christian Watson (WR) in WR -- 16.3 proj pts, currently on bench."
     ],
-    "projected_total": 128.88
+    "projected_total": 128.49
   },
   "waiver_targets": [
     {
       "id": 4432577,
       "name": "C.J. Stroud",
       "pos": "QB",
-      "proj_value": 5.28,
-      "percent_owned": 86.69,
-      "percent_started": 40.77,
+      "proj_value": 5.27,
+      "percent_owned": 86.67,
+      "percent_started": 43.99,
       "recent_activity_note": "DROPPED by Epstein Elementary"
     },
     {
@@ -300,17 +300,17 @@
       "name": "Juwan Johnson",
       "pos": "TE",
       "proj_value": 3.72,
-      "percent_owned": 23.83,
-      "percent_started": 5.92,
+      "percent_owned": 23.85,
+      "percent_started": 6.28,
       "recent_activity_note": "DROPPED by Gaza Goyim"
     },
     {
       "id": 4837248,
       "name": "Fernando Mendoza",
       "pos": "QB",
-      "proj_value": 3.34,
-      "percent_owned": 36.73,
-      "percent_started": 9.31,
+      "proj_value": 3.69,
+      "percent_owned": 36.8,
+      "percent_started": 12.75,
       "recent_activity_note": "DROPPED by Gaza Goyim"
     },
     {
@@ -318,8 +318,8 @@
       "name": "Cam Ward",
       "pos": "QB",
       "proj_value": 0.0,
-      "percent_owned": 61.76,
-      "percent_started": 42.26,
+      "percent_owned": 61.77,
+      "percent_started": 44.62,
       "recent_activity_note": null
     },
     {
@@ -327,8 +327,8 @@
       "name": "Dalton Schultz",
       "pos": "TE",
       "proj_value": 0.0,
-      "percent_owned": 25.9,
-      "percent_started": 8.18,
+      "percent_owned": 25.89,
+      "percent_started": 8.34,
       "recent_activity_note": null
     },
     {
@@ -337,7 +337,7 @@
       "pos": "TE",
       "proj_value": -0.41,
       "percent_owned": 7.03,
-      "percent_started": 3.26,
+      "percent_started": 3.25,
       "recent_activity_note": null
     },
     {
@@ -345,8 +345,8 @@
       "name": "J.J. McCarthy",
       "pos": "QB",
       "proj_value": -0.47,
-      "percent_owned": 25.44,
-      "percent_started": 7.59,
+      "percent_owned": 25.42,
+      "percent_started": 7.71,
       "recent_activity_note": null
     },
     {
@@ -354,35 +354,35 @@
       "name": "Gunnar Helm",
       "pos": "TE",
       "proj_value": -0.58,
-      "percent_owned": 2.13,
-      "percent_started": 0.67,
+      "percent_owned": 2.19,
+      "percent_started": 0.77,
       "recent_activity_note": null
     },
     {
       "id": 4243331,
       "name": "Cade Otton",
       "pos": "TE",
-      "proj_value": -0.74,
-      "percent_owned": 50.69,
-      "percent_started": 33.23,
+      "proj_value": -0.73,
+      "percent_owned": 50.53,
+      "percent_started": 32.11,
       "recent_activity_note": null
     },
     {
       "id": 4385690,
       "name": "Dalton Kincaid",
       "pos": "TE",
-      "proj_value": -0.99,
-      "percent_owned": 76.69,
-      "percent_started": 31.6,
+      "proj_value": -0.98,
+      "percent_owned": 76.64,
+      "percent_started": 31.47,
       "recent_activity_note": null
     },
     {
       "id": 4240391,
       "name": "Tommy DeVito",
       "pos": "QB",
-      "proj_value": -1.15,
+      "proj_value": -1.36,
       "percent_owned": 2.63,
-      "percent_started": 0.69,
+      "percent_started": 0.79,
       "recent_activity_note": null
     },
     {
@@ -390,35 +390,35 @@
       "name": "Dallas Goedert",
       "pos": "TE",
       "proj_value": -1.54,
-      "percent_owned": 54.95,
-      "percent_started": 8.21,
-      "recent_activity_note": null
-    },
-    {
-      "id": 4367209,
-      "name": "Greg Dulcich",
-      "pos": "TE",
-      "proj_value": -2.52,
-      "percent_owned": 5.04,
-      "percent_started": 1.8,
+      "percent_owned": 54.9,
+      "percent_started": 8.36,
       "recent_activity_note": null
     },
     {
       "id": 4429086,
       "name": "Michael Mayer",
       "pos": "TE",
-      "proj_value": -2.64,
-      "percent_owned": 19.51,
-      "percent_started": 2.86,
+      "proj_value": -2.56,
+      "percent_owned": 19.49,
+      "percent_started": 2.95,
       "recent_activity_note": "DROPPED by EDPs Cupcake"
+    },
+    {
+      "id": 4367209,
+      "name": "Greg Dulcich",
+      "pos": "TE",
+      "proj_value": -2.63,
+      "percent_owned": 5.03,
+      "percent_started": 1.81,
+      "recent_activity_note": null
     },
     {
       "id": 4360635,
       "name": "Chig Okonkwo",
       "pos": "TE",
       "proj_value": -2.69,
-      "percent_owned": 58.59,
-      "percent_started": 31.53,
+      "percent_owned": 58.37,
+      "percent_started": 30.2,
       "recent_activity_note": null
     }
   ]
