@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T01:59:09.947820+00:00",
-  "week": 15,
+  "generated_at": "2026-12-22T11:06:28.493970+00:00",
+  "week": 16,
   "team_name": "EDP445 Daddy",
   "matchup": {
-    "opponent_name": "Torta pounders",
-    "my_score": 104.18,
-    "opp_score": 146.28,
-    "my_projected": 104.18,
-    "opp_projected": 146.28
+    "opponent_name": "Adolf ",
+    "my_score": 0.0,
+    "opp_score": 0.0,
+    "my_projected": 122.47,
+    "opp_projected": 112.72
   },
   "lineup": {
     "recommended_starters": [
@@ -20,26 +20,9 @@
           "pro_team": "SF",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 22.99,
+          "proj_week_pts": 18.93,
           "lineup_slot": "QB",
           "injury_status": "ACTIVE",
-          "percent_owned": -1,
-          "percent_started": -1,
-          "total_points": 0
-        }
-      },
-      {
-        "slot": "RB",
-        "player": {
-          "id": 4426385,
-          "name": "Zach Charbonnet",
-          "pos": "RB",
-          "pro_team": "SEA",
-          "bye": null,
-          "proj_pts": 0,
-          "proj_week_pts": 19.77,
-          "lineup_slot": "RB",
-          "injury_status": "QUESTIONABLE",
           "percent_owned": -1,
           "percent_started": -1,
           "total_points": 0
@@ -54,9 +37,26 @@
           "pro_team": "ATL",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 18.87,
+          "proj_week_pts": 19.08,
           "lineup_slot": "RB",
           "injury_status": "QUESTIONABLE",
+          "percent_owned": -1,
+          "percent_started": -1,
+          "total_points": 0
+        }
+      },
+      {
+        "slot": "RB",
+        "player": {
+          "id": 4882093,
+          "name": "Bhayshul Tuten",
+          "pos": "RB",
+          "pro_team": "JAX",
+          "bye": null,
+          "proj_pts": 0,
+          "proj_week_pts": 18.24,
+          "lineup_slot": "BE",
+          "injury_status": "ACTIVE",
           "percent_owned": -1,
           "percent_started": -1,
           "total_points": 0
@@ -71,7 +71,7 @@
           "pro_team": "GB",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 16.62,
+          "proj_week_pts": 16.29,
           "lineup_slot": "BE",
           "injury_status": "ACTIVE",
           "percent_owned": -1,
@@ -88,7 +88,7 @@
           "pro_team": "ATL",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 14.98,
+          "proj_week_pts": 15.64,
           "lineup_slot": "WR",
           "injury_status": "QUESTIONABLE",
           "percent_owned": -1,
@@ -105,7 +105,7 @@
           "pro_team": "DET",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 9.55,
+          "proj_week_pts": 9.83,
           "lineup_slot": "TE",
           "injury_status": "ACTIVE",
           "percent_owned": -1,
@@ -122,7 +122,7 @@
           "pro_team": "JAX",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 6.44,
+          "proj_week_pts": 5.02,
           "lineup_slot": "D/ST",
           "injury_status": "NORMAL",
           "percent_owned": -1,
@@ -139,7 +139,7 @@
           "pro_team": "HOU",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 10.28,
+          "proj_week_pts": 10.19,
           "lineup_slot": "K",
           "injury_status": "ACTIVE",
           "percent_owned": -1,
@@ -150,15 +150,15 @@
       {
         "slot": "RB/WR/TE",
         "player": {
-          "id": 4882093,
-          "name": "Bhayshul Tuten",
+          "id": 4426385,
+          "name": "Zach Charbonnet",
           "pos": "RB",
-          "pro_team": "JAX",
+          "pro_team": "SEA",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 14.71,
-          "lineup_slot": "BE",
-          "injury_status": "ACTIVE",
+          "proj_week_pts": 15.66,
+          "lineup_slot": "RB",
+          "injury_status": "QUESTIONABLE",
           "percent_owned": -1,
           "percent_started": -1,
           "total_points": 0
@@ -167,28 +167,28 @@
     ],
     "bench": [
       {
-        "id": 4426348,
-        "name": "Jayden Daniels",
-        "pos": "QB",
-        "pro_team": "WSH",
-        "bye": null,
-        "proj_pts": 0,
-        "proj_week_pts": 18.89,
-        "lineup_slot": "BE",
-        "injury_status": "ACTIVE",
-        "percent_owned": -1,
-        "percent_started": -1,
-        "total_points": 0
-      },
-      {
         "id": 4361370,
         "name": "Chris Olave",
         "pos": "WR",
         "pro_team": "NO",
         "bye": null,
         "proj_pts": 0,
-        "proj_week_pts": 14.66,
+        "proj_week_pts": 15.45,
         "lineup_slot": "RB/WR/TE",
+        "injury_status": "ACTIVE",
+        "percent_owned": -1,
+        "percent_started": -1,
+        "total_points": 0
+      },
+      {
+        "id": 4426348,
+        "name": "Jayden Daniels",
+        "pos": "QB",
+        "pro_team": "WSH",
+        "bye": null,
+        "proj_pts": 0,
+        "proj_week_pts": 13.67,
+        "lineup_slot": "BE",
         "injury_status": "ACTIVE",
         "percent_owned": -1,
         "percent_started": -1,
@@ -201,7 +201,7 @@
         "pro_team": "NYJ",
         "bye": null,
         "proj_pts": 0,
-        "proj_week_pts": 13.26,
+        "proj_week_pts": 12.66,
         "lineup_slot": "WR",
         "injury_status": "ACTIVE",
         "percent_owned": -1,
@@ -215,49 +215,7 @@
         "pro_team": "DEN",
         "bye": null,
         "proj_pts": 0,
-        "proj_week_pts": 12.07,
-        "lineup_slot": "BE",
-        "injury_status": "ACTIVE",
-        "percent_owned": -1,
-        "percent_started": -1,
-        "total_points": 0
-      },
-      {
-        "id": 2976212,
-        "name": "Stefon Diggs",
-        "pos": "WR",
-        "pro_team": "WSH",
-        "bye": null,
-        "proj_pts": 0,
-        "proj_week_pts": 11.18,
-        "lineup_slot": "BE",
-        "injury_status": "ACTIVE",
-        "percent_owned": -1,
-        "percent_started": -1,
-        "total_points": 0
-      },
-      {
-        "id": 4685247,
-        "name": "Braelon Allen",
-        "pos": "RB",
-        "pro_team": "NYJ",
-        "bye": null,
-        "proj_pts": 0,
-        "proj_week_pts": 11.01,
-        "lineup_slot": "BE",
-        "injury_status": "ACTIVE",
-        "percent_owned": -1,
-        "percent_started": -1,
-        "total_points": 0
-      },
-      {
-        "id": 4696981,
-        "name": "Cam Skattebo",
-        "pos": "RB",
-        "pro_team": "NYG",
-        "bye": null,
-        "proj_pts": 0,
-        "proj_week_pts": 9.89,
+        "proj_week_pts": 12.4,
         "lineup_slot": "BE",
         "injury_status": "ACTIVE",
         "percent_owned": -1,
@@ -271,19 +229,61 @@
         "pro_team": "LAR",
         "bye": null,
         "proj_pts": 0,
-        "proj_week_pts": 0,
+        "proj_week_pts": 11.85,
         "lineup_slot": "IR",
         "injury_status": "INJURY_RESERVE",
+        "percent_owned": -1,
+        "percent_started": -1,
+        "total_points": 0
+      },
+      {
+        "id": 4685247,
+        "name": "Braelon Allen",
+        "pos": "RB",
+        "pro_team": "NYJ",
+        "bye": null,
+        "proj_pts": 0,
+        "proj_week_pts": 11.56,
+        "lineup_slot": "BE",
+        "injury_status": "ACTIVE",
+        "percent_owned": -1,
+        "percent_started": -1,
+        "total_points": 0
+      },
+      {
+        "id": 2976212,
+        "name": "Stefon Diggs",
+        "pos": "WR",
+        "pro_team": "WSH",
+        "bye": null,
+        "proj_pts": 0,
+        "proj_week_pts": 10.37,
+        "lineup_slot": "BE",
+        "injury_status": "ACTIVE",
+        "percent_owned": -1,
+        "percent_started": -1,
+        "total_points": 0
+      },
+      {
+        "id": 4696981,
+        "name": "Cam Skattebo",
+        "pos": "RB",
+        "pro_team": "NYG",
+        "bye": null,
+        "proj_pts": 0,
+        "proj_week_pts": 9.9,
+        "lineup_slot": "BE",
+        "injury_status": "ACTIVE",
         "percent_owned": -1,
         "percent_started": -1,
         "total_points": 0
       }
     ],
     "reasoning": [
-      "Start Christian Watson (WR) in WR -- 16.6 proj pts, currently on bench.",
-      "Start Bhayshul Tuten (RB) in RB/WR/TE -- 14.7 proj pts, currently on bench."
+      "Start Bhayshul Tuten (RB) in RB -- 18.2 proj pts, currently on bench.",
+      "Start Christian Watson (WR) in WR -- 16.3 proj pts, currently on bench."
     ],
-    "projected_total": 134.21
+    "projected_total": 128.88
   },
   "waiver_targets": [
     {
@@ -291,8 +291,8 @@
       "name": "C.J. Stroud",
       "pos": "QB",
       "proj_value": 5.28,
-      "percent_owned": 86.79,
-      "percent_started": 40.56,
+      "percent_owned": 86.69,
+      "percent_started": 40.77,
       "recent_activity_note": "DROPPED by Epstein Elementary"
     },
     {
@@ -301,7 +301,7 @@
       "pos": "TE",
       "proj_value": 3.72,
       "percent_owned": 23.83,
-      "percent_started": 5.82,
+      "percent_started": 5.92,
       "recent_activity_note": "DROPPED by Gaza Goyim"
     },
     {
@@ -309,8 +309,8 @@
       "name": "Fernando Mendoza",
       "pos": "QB",
       "proj_value": 3.34,
-      "percent_owned": 36.71,
-      "percent_started": 9.06,
+      "percent_owned": 36.73,
+      "percent_started": 9.31,
       "recent_activity_note": "DROPPED by Gaza Goyim"
     },
     {
@@ -318,8 +318,8 @@
       "name": "Cam Ward",
       "pos": "QB",
       "proj_value": 0.0,
-      "percent_owned": 61.79,
-      "percent_started": 42.1,
+      "percent_owned": 61.76,
+      "percent_started": 42.26,
       "recent_activity_note": null
     },
     {
@@ -328,7 +328,7 @@
       "pos": "TE",
       "proj_value": 0.0,
       "percent_owned": 25.9,
-      "percent_started": 8.14,
+      "percent_started": 8.18,
       "recent_activity_note": null
     },
     {
@@ -336,8 +336,8 @@
       "name": "Colby Parkinson",
       "pos": "TE",
       "proj_value": -0.41,
-      "percent_owned": 7.04,
-      "percent_started": 3.27,
+      "percent_owned": 7.03,
+      "percent_started": 3.26,
       "recent_activity_note": null
     },
     {
@@ -346,7 +346,7 @@
       "pos": "QB",
       "proj_value": -0.47,
       "percent_owned": 25.44,
-      "percent_started": 7.58,
+      "percent_started": 7.59,
       "recent_activity_note": null
     },
     {
@@ -354,8 +354,8 @@
       "name": "Gunnar Helm",
       "pos": "TE",
       "proj_value": -0.58,
-      "percent_owned": 2.12,
-      "percent_started": 0.6,
+      "percent_owned": 2.13,
+      "percent_started": 0.67,
       "recent_activity_note": null
     },
     {
@@ -363,8 +363,8 @@
       "name": "Cade Otton",
       "pos": "TE",
       "proj_value": -0.74,
-      "percent_owned": 50.73,
-      "percent_started": 33.31,
+      "percent_owned": 50.69,
+      "percent_started": 33.23,
       "recent_activity_note": null
     },
     {
@@ -372,8 +372,8 @@
       "name": "Dalton Kincaid",
       "pos": "TE",
       "proj_value": -0.99,
-      "percent_owned": 76.73,
-      "percent_started": 31.59,
+      "percent_owned": 76.69,
+      "percent_started": 31.6,
       "recent_activity_note": null
     },
     {
@@ -382,7 +382,7 @@
       "pos": "QB",
       "proj_value": -1.15,
       "percent_owned": 2.63,
-      "percent_started": 0.68,
+      "percent_started": 0.69,
       "recent_activity_note": null
     },
     {
@@ -390,8 +390,8 @@
       "name": "Dallas Goedert",
       "pos": "TE",
       "proj_value": -1.54,
-      "percent_owned": 54.97,
-      "percent_started": 8.19,
+      "percent_owned": 54.95,
+      "percent_started": 8.21,
       "recent_activity_note": null
     },
     {
@@ -400,7 +400,7 @@
       "pos": "TE",
       "proj_value": -2.52,
       "percent_owned": 5.04,
-      "percent_started": 1.79,
+      "percent_started": 1.8,
       "recent_activity_note": null
     },
     {
@@ -409,7 +409,7 @@
       "pos": "TE",
       "proj_value": -2.64,
       "percent_owned": 19.51,
-      "percent_started": 2.84,
+      "percent_started": 2.86,
       "recent_activity_note": "DROPPED by EDPs Cupcake"
     },
     {
@@ -417,8 +417,8 @@
       "name": "Chig Okonkwo",
       "pos": "TE",
       "proj_value": -2.69,
-      "percent_owned": 58.63,
-      "percent_started": 31.78,
+      "percent_owned": 58.59,
+      "percent_started": 31.53,
       "recent_activity_note": null
     }
   ]
