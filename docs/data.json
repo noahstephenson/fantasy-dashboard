@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-25T21:09:49.976446+00:00",
+  "generated_at": "2026-12-26T05:00:02.741162+00:00",
   "week": 16,
   "team_name": "EDP445 Daddy",
   "matchup": {
     "opponent_name": "Adolf ",
     "my_score": 4.0,
-    "opp_score": 40.6,
-    "my_projected": 66.02,
-    "opp_projected": 79.53
+    "opp_score": 40.4,
+    "my_projected": 66.03,
+    "opp_projected": 80.07
   },
   "lineup": {
     "recommended_starters": [
@@ -20,26 +20,9 @@
           "pro_team": "SF",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 19.19,
+          "proj_week_pts": 19.2,
           "lineup_slot": "QB",
           "injury_status": "ACTIVE",
-          "percent_owned": -1,
-          "percent_started": -1,
-          "total_points": 0
-        }
-      },
-      {
-        "slot": "RB",
-        "player": {
-          "id": 4430807,
-          "name": "Bijan Robinson",
-          "pos": "RB",
-          "pro_team": "ATL",
-          "bye": null,
-          "proj_pts": 0,
-          "proj_week_pts": 18.61,
-          "lineup_slot": "RB",
-          "injury_status": "OUT",
           "percent_owned": -1,
           "percent_started": -1,
           "total_points": 0
@@ -56,7 +39,24 @@
           "proj_pts": 0,
           "proj_week_pts": 18.24,
           "lineup_slot": "BE",
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
+          "percent_owned": -1,
+          "percent_started": -1,
+          "total_points": 0
+        }
+      },
+      {
+        "slot": "RB",
+        "player": {
+          "id": 4568490,
+          "name": "RJ Harvey",
+          "pos": "RB",
+          "pro_team": "DEN",
+          "bye": null,
+          "proj_pts": 0,
+          "proj_week_pts": 12.4,
+          "lineup_slot": "BE",
+          "injury_status": "ACTIVE",
           "percent_owned": -1,
           "percent_started": -1,
           "total_points": 0
@@ -71,7 +71,7 @@
           "pro_team": "GB",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 16.3,
+          "proj_week_pts": 16.29,
           "lineup_slot": "BE",
           "injury_status": "ACTIVE",
           "percent_owned": -1,
@@ -150,15 +150,15 @@
       {
         "slot": "RB/WR/TE",
         "player": {
-          "id": 4426502,
-          "name": "Drake London",
+          "id": 4569618,
+          "name": "Garrett Wilson",
           "pos": "WR",
-          "pro_team": "ATL",
+          "pro_team": "NYJ",
           "bye": null,
           "proj_pts": 0,
-          "proj_week_pts": 14.67,
+          "proj_week_pts": 12.53,
           "lineup_slot": "WR",
-          "injury_status": "OUT",
+          "injury_status": "ACTIVE",
           "percent_owned": -1,
           "percent_started": -1,
           "total_points": 0
@@ -174,34 +174,6 @@
         "bye": null,
         "proj_pts": 0,
         "proj_week_pts": 13.68,
-        "lineup_slot": "BE",
-        "injury_status": "ACTIVE",
-        "percent_owned": -1,
-        "percent_started": -1,
-        "total_points": 0
-      },
-      {
-        "id": 4569618,
-        "name": "Garrett Wilson",
-        "pos": "WR",
-        "pro_team": "NYJ",
-        "bye": null,
-        "proj_pts": 0,
-        "proj_week_pts": 12.53,
-        "lineup_slot": "WR",
-        "injury_status": "ACTIVE",
-        "percent_owned": -1,
-        "percent_started": -1,
-        "total_points": 0
-      },
-      {
-        "id": 4568490,
-        "name": "RJ Harvey",
-        "pos": "RB",
-        "pro_team": "DEN",
-        "bye": null,
-        "proj_pts": 0,
-        "proj_week_pts": 12.4,
         "lineup_slot": "BE",
         "injury_status": "ACTIVE",
         "percent_owned": -1,
@@ -251,6 +223,34 @@
         "total_points": 0
       },
       {
+        "id": 4430807,
+        "name": "Bijan Robinson",
+        "pos": "RB",
+        "pro_team": "ATL",
+        "bye": null,
+        "proj_pts": 0,
+        "proj_week_pts": 0,
+        "lineup_slot": "RB",
+        "injury_status": "OUT",
+        "percent_owned": -1,
+        "percent_started": -1,
+        "total_points": 0
+      },
+      {
+        "id": 4426502,
+        "name": "Drake London",
+        "pos": "WR",
+        "pro_team": "ATL",
+        "bye": null,
+        "proj_pts": 0,
+        "proj_week_pts": 0,
+        "lineup_slot": "WR",
+        "injury_status": "OUT",
+        "percent_owned": -1,
+        "percent_started": -1,
+        "total_points": 0
+      },
+      {
         "id": 16800,
         "name": "Davante Adams",
         "pos": "WR",
@@ -281,16 +281,17 @@
     ],
     "reasoning": [
       "Start Bhayshul Tuten (RB) in RB -- 18.2 proj pts, currently on bench.",
+      "Start RJ Harvey (RB) in RB -- 12.4 proj pts, currently on bench.",
       "Start Christian Watson (WR) in WR -- 16.3 proj pts, currently on bench."
     ],
-    "projected_total": 126.72
+    "projected_total": 118.37
   },
   "waiver_targets": [
     {
       "id": 4432577,
       "name": "C.J. Stroud",
       "pos": "QB",
-      "proj_value": 4.48,
+      "proj_value": 4.46,
       "percent_owned": 85.33,
       "percent_started": 44.17,
       "recent_activity_note": "DROPPED by Epstein Elementary"
@@ -300,8 +301,8 @@
       "name": "Fernando Mendoza",
       "pos": "QB",
       "proj_value": 3.69,
-      "percent_owned": 63.55,
-      "percent_started": 41.4,
+      "percent_owned": 64.28,
+      "percent_started": 42.6,
       "recent_activity_note": "DROPPED by Gaza Goyim"
     },
     {
@@ -309,8 +310,8 @@
       "name": "Juwan Johnson",
       "pos": "TE",
       "proj_value": 0.06,
-      "percent_owned": 33.96,
-      "percent_started": 15.06,
+      "percent_owned": 34.13,
+      "percent_started": 15.34,
       "recent_activity_note": "DROPPED by Gaza Goyim"
     },
     {
@@ -318,8 +319,8 @@
       "name": "Cam Ward",
       "pos": "QB",
       "proj_value": 0.0,
-      "percent_owned": 69.83,
-      "percent_started": 53.94,
+      "percent_owned": 70.11,
+      "percent_started": 54.19,
       "recent_activity_note": null
     },
     {
@@ -327,17 +328,35 @@
       "name": "J.J. McCarthy",
       "pos": "QB",
       "proj_value": -0.48,
-      "percent_owned": 24.71,
-      "percent_started": 7.66,
+      "percent_owned": 24.61,
+      "percent_started": 7.64,
+      "recent_activity_note": null
+    },
+    {
+      "id": 4870653,
+      "name": "KC Concepcion",
+      "pos": "WR",
+      "proj_value": -1.0,
+      "percent_owned": 78.43,
+      "percent_started": 33.09,
       "recent_activity_note": null
     },
     {
       "id": 4240391,
       "name": "Tommy DeVito",
       "pos": "QB",
-      "proj_value": -1.36,
-      "percent_owned": 4.04,
-      "percent_started": 1.77,
+      "proj_value": -1.37,
+      "percent_owned": 4.07,
+      "percent_started": 1.79,
+      "recent_activity_note": null
+    },
+    {
+      "id": 3916433,
+      "name": "Jakobi Meyers",
+      "pos": "WR",
+      "proj_value": -3.17,
+      "percent_owned": 81.01,
+      "percent_started": 30.3,
       "recent_activity_note": null
     },
     {
@@ -345,15 +364,24 @@
       "name": "Colby Parkinson",
       "pos": "TE",
       "proj_value": -3.29,
-      "percent_owned": 7.46,
-      "percent_started": 3.35,
+      "percent_owned": 7.47,
+      "percent_started": 3.4,
+      "recent_activity_note": null
+    },
+    {
+      "id": 4699354,
+      "name": "Harrison Wallace III",
+      "pos": "WR",
+      "proj_value": -3.7,
+      "percent_owned": 25.11,
+      "percent_started": 9.89,
       "recent_activity_note": null
     },
     {
       "id": 3117256,
       "name": "Dalton Schultz",
       "pos": "TE",
-      "proj_value": -4.05,
+      "proj_value": -4.04,
       "percent_owned": 25.49,
       "percent_started": 8.68,
       "recent_activity_note": null
@@ -362,18 +390,9 @@
       "id": 4432762,
       "name": "Shedeur Sanders",
       "pos": "QB",
-      "proj_value": -4.07,
-      "percent_owned": 25.25,
-      "percent_started": 9.13,
-      "recent_activity_note": null
-    },
-    {
-      "id": 4870653,
-      "name": "KC Concepcion",
-      "pos": "WR",
-      "proj_value": -4.16,
-      "percent_owned": 78.45,
-      "percent_started": 31.48,
+      "proj_value": -4.11,
+      "percent_owned": 24.99,
+      "percent_started": 8.9,
       "recent_activity_note": null
     },
     {
@@ -381,17 +400,17 @@
       "name": "Gunnar Helm",
       "pos": "TE",
       "proj_value": -4.25,
-      "percent_owned": 23.77,
-      "percent_started": 17.39,
+      "percent_owned": 24.43,
+      "percent_started": 18.01,
       "recent_activity_note": null
     },
     {
       "id": 4372780,
       "name": "Tommy Tremble",
       "pos": "TE",
-      "proj_value": -4.39,
-      "percent_owned": 25.52,
-      "percent_started": 14.47,
+      "proj_value": -4.27,
+      "percent_owned": 26.1,
+      "percent_started": 15.25,
       "recent_activity_note": null
     },
     {
@@ -399,26 +418,8 @@
       "name": "Cade Otton",
       "pos": "TE",
       "proj_value": -4.4,
-      "percent_owned": 42.03,
-      "percent_started": 21.91,
-      "recent_activity_note": null
-    },
-    {
-      "id": 4385690,
-      "name": "Dalton Kincaid",
-      "pos": "TE",
-      "proj_value": -4.65,
-      "percent_owned": 74.4,
-      "percent_started": 27.8,
-      "recent_activity_note": null
-    },
-    {
-      "id": 3121023,
-      "name": "Dallas Goedert",
-      "pos": "TE",
-      "proj_value": -5.57,
-      "percent_owned": 53.56,
-      "percent_started": 9.44,
+      "percent_owned": 41.5,
+      "percent_started": 21.51,
       "recent_activity_note": null
     }
   ]
