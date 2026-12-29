@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-28T18:43:01.849646+00:00",
+  "generated_at": "2026-12-29T02:49:44.543181+00:00",
   "week": 16,
   "team_name": "EDP445 Daddy",
   "matchup": {
     "opponent_name": "Adolf ",
-    "my_score": 54.14,
-    "opp_score": 47.4,
-    "my_projected": 63.97,
-    "opp_projected": 62.37
+    "my_score": 57.64,
+    "opp_score": 52.9,
+    "my_projected": 62.56,
+    "opp_projected": 60.39
   },
   "lineup": {
     "recommended_starters": [
@@ -329,7 +329,7 @@
       "pos": "WR",
       "proj_value": -1.25,
       "percent_owned": 38.22,
-      "percent_started": 12.68,
+      "percent_started": 12.69,
       "recent_activity_note": null
     },
     {
