@@ -1,13 +1,13 @@
 {
-  "generated_at": "2027-01-01T01:15:04.520841+00:00",
+  "generated_at": "2027-01-01T12:17:15.409964+00:00",
   "week": 17,
   "team_name": "EDP445 Daddy",
   "matchup": {
     "opponent_name": "Adolf ",
     "my_score": 0.0,
-    "opp_score": 0.0,
+    "opp_score": 24.7,
     "my_projected": 120.08,
-    "opp_projected": 99.51
+    "opp_projected": 111.58
   },
   "lineup": {
     "recommended_starters": [
@@ -291,8 +291,8 @@
       "name": "C.J. Stroud",
       "pos": "QB",
       "proj_value": 4.44,
-      "percent_owned": 83.76,
-      "percent_started": 42.08,
+      "percent_owned": 83.46,
+      "percent_started": 41.78,
       "recent_activity_note": "DROPPED by Epstein Elementary"
     },
     {
@@ -300,8 +300,8 @@
       "name": "Dalton Kincaid",
       "pos": "TE",
       "proj_value": 0.0,
-      "percent_owned": 75.86,
-      "percent_started": 30.41,
+      "percent_owned": 75.87,
+      "percent_started": 30.47,
       "recent_activity_note": null
     },
     {
@@ -309,8 +309,8 @@
       "name": "Shedeur Sanders",
       "pos": "QB",
       "proj_value": -0.92,
-      "percent_owned": 25.54,
-      "percent_started": 10.74,
+      "percent_owned": 25.67,
+      "percent_started": 11.05,
       "recent_activity_note": null
     },
     {
@@ -318,8 +318,8 @@
       "name": "Jameis Winston",
       "pos": "QB",
       "proj_value": -1.0,
-      "percent_owned": 11.16,
-      "percent_started": 6.54,
+      "percent_owned": 12.14,
+      "percent_started": 7.45,
       "recent_activity_note": null
     },
     {
@@ -327,8 +327,8 @@
       "name": "Colby Parkinson",
       "pos": "TE",
       "proj_value": -1.01,
-      "percent_owned": 9.47,
-      "percent_started": 4.76,
+      "percent_owned": 9.71,
+      "percent_started": 4.92,
       "recent_activity_note": null
     },
     {
@@ -336,8 +336,8 @@
       "name": "Caleb Douglas",
       "pos": "WR",
       "proj_value": -1.13,
-      "percent_owned": 45.43,
-      "percent_started": 18.75,
+      "percent_owned": 45.92,
+      "percent_started": 19.5,
       "recent_activity_note": null
     },
     {
@@ -345,8 +345,8 @@
       "name": "Antonio Williams",
       "pos": "WR",
       "proj_value": -1.4,
-      "percent_owned": 35.39,
-      "percent_started": 10.09,
+      "percent_owned": 36.23,
+      "percent_started": 11.0,
       "recent_activity_note": null
     },
     {
@@ -354,8 +354,8 @@
       "name": "Fernando Mendoza",
       "pos": "QB",
       "proj_value": -1.49,
-      "percent_owned": 68.8,
-      "percent_started": 45.14,
+      "percent_owned": 69.4,
+      "percent_started": 45.82,
       "recent_activity_note": "DROPPED by Gaza Goyim"
     },
     {
@@ -363,8 +363,8 @@
       "name": "Justice Hill",
       "pos": "RB",
       "proj_value": -1.62,
-      "percent_owned": 51.56,
-      "percent_started": 23.33,
+      "percent_owned": 51.58,
+      "percent_started": 23.66,
       "recent_activity_note": null
     },
     {
@@ -372,8 +372,8 @@
       "name": "Juwan Johnson",
       "pos": "TE",
       "proj_value": -1.81,
-      "percent_owned": 39.53,
-      "percent_started": 18.94,
+      "percent_owned": 40.19,
+      "percent_started": 19.47,
       "recent_activity_note": "DROPPED by Gaza Goyim"
     },
     {
@@ -381,8 +381,8 @@
       "name": "Kaelon Black",
       "pos": "RB",
       "proj_value": -1.96,
-      "percent_owned": 40.58,
-      "percent_started": 12.11,
+      "percent_owned": 57.25,
+      "percent_started": 31.65,
       "recent_activity_note": null
     },
     {
@@ -390,8 +390,8 @@
       "name": "Spencer Rattler",
       "pos": "QB",
       "proj_value": -2.02,
-      "percent_owned": 14.83,
-      "percent_started": 9.46,
+      "percent_owned": 15.29,
+      "percent_started": 9.93,
       "recent_activity_note": null
     },
     {
@@ -399,8 +399,8 @@
       "name": "Greg Dulcich",
       "pos": "TE",
       "proj_value": -2.53,
-      "percent_owned": 4.76,
-      "percent_started": 1.86,
+      "percent_owned": 4.8,
+      "percent_started": 1.89,
       "recent_activity_note": null
     },
     {
@@ -408,8 +408,8 @@
       "name": "Dalton Schultz",
       "pos": "TE",
       "proj_value": -2.94,
-      "percent_owned": 25.13,
-      "percent_started": 8.21,
+      "percent_owned": 25.06,
+      "percent_started": 8.15,
       "recent_activity_note": null
     },
     {
@@ -417,8 +417,8 @@
       "name": "Dylan Sampson",
       "pos": "RB",
       "proj_value": -3.2,
-      "percent_owned": 45.47,
-      "percent_started": 15.0,
+      "percent_owned": 45.58,
+      "percent_started": 15.53,
       "recent_activity_note": null
     }
   ]
