@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T05:17:39.191250+00:00",
+  "generated_at": "2027-01-02T15:10:42.316631+00:00",
   "week": 17,
   "team_name": "EDP445 Daddy",
   "matchup": {
@@ -291,8 +291,8 @@
       "name": "C.J. Stroud",
       "pos": "QB",
       "proj_value": 4.44,
-      "percent_owned": 83.26,
-      "percent_started": 41.47,
+      "percent_owned": 83.41,
+      "percent_started": 41.5,
       "recent_activity_note": "DROPPED by Epstein Elementary"
     },
     {
@@ -300,8 +300,8 @@
       "name": "Caleb Douglas",
       "pos": "WR",
       "proj_value": 1.88,
-      "percent_owned": 47.74,
-      "percent_started": 22.25,
+      "percent_owned": 48.27,
+      "percent_started": 22.57,
       "recent_activity_note": null
     },
     {
@@ -309,8 +309,8 @@
       "name": "Antonio Williams",
       "pos": "WR",
       "proj_value": 1.62,
-      "percent_owned": 38.63,
-      "percent_started": 14.31,
+      "percent_owned": 39.32,
+      "percent_started": 14.85,
       "recent_activity_note": null
     },
     {
@@ -318,8 +318,8 @@
       "name": "Dalton Kincaid",
       "pos": "TE",
       "proj_value": 0.0,
-      "percent_owned": 76.01,
-      "percent_started": 30.5,
+      "percent_owned": 76.27,
+      "percent_started": 30.62,
       "recent_activity_note": null
     },
     {
@@ -327,8 +327,8 @@
       "name": "Konata Mumpfield",
       "pos": "WR",
       "proj_value": -0.44,
-      "percent_owned": 29.86,
-      "percent_started": 12.16,
+      "percent_owned": 30.33,
+      "percent_started": 12.44,
       "recent_activity_note": null
     },
     {
@@ -336,8 +336,8 @@
       "name": "Keenan Allen",
       "pos": "WR",
       "proj_value": -0.81,
-      "percent_owned": 52.99,
-      "percent_started": 17.02,
+      "percent_owned": 55.86,
+      "percent_started": 20.12,
       "recent_activity_note": null
     },
     {
@@ -345,8 +345,8 @@
       "name": "Shedeur Sanders",
       "pos": "QB",
       "proj_value": -0.92,
-      "percent_owned": 25.82,
-      "percent_started": 11.28,
+      "percent_owned": 26.01,
+      "percent_started": 11.39,
       "recent_activity_note": null
     },
     {
@@ -354,8 +354,8 @@
       "name": "Jameis Winston",
       "pos": "QB",
       "proj_value": -1.0,
-      "percent_owned": 13.18,
-      "percent_started": 8.3,
+      "percent_owned": 13.52,
+      "percent_started": 8.55,
       "recent_activity_note": null
     },
     {
@@ -363,8 +363,8 @@
       "name": "Savion Williams",
       "pos": "WR",
       "proj_value": -1.24,
-      "percent_owned": 4.7,
-      "percent_started": 1.53,
+      "percent_owned": 4.82,
+      "percent_started": 1.57,
       "recent_activity_note": null
     },
     {
@@ -372,8 +372,8 @@
       "name": "Colby Parkinson",
       "pos": "TE",
       "proj_value": -1.31,
-      "percent_owned": 10.04,
-      "percent_started": 5.16,
+      "percent_owned": 10.18,
+      "percent_started": 5.25,
       "recent_activity_note": null
     },
     {
@@ -381,8 +381,8 @@
       "name": "Fernando Mendoza",
       "pos": "QB",
       "proj_value": -1.41,
-      "percent_owned": 70.01,
-      "percent_started": 46.5,
+      "percent_owned": 70.56,
+      "percent_started": 46.91,
       "recent_activity_note": "DROPPED by Gaza Goyim"
     },
     {
@@ -390,8 +390,8 @@
       "name": "Ted Hurst III",
       "pos": "WR",
       "proj_value": -1.47,
-      "percent_owned": 15.15,
-      "percent_started": 4.31,
+      "percent_owned": 15.26,
+      "percent_started": 4.35,
       "recent_activity_note": null
     },
     {
@@ -399,8 +399,8 @@
       "name": "Kaelon Black",
       "pos": "RB",
       "proj_value": -1.6,
-      "percent_owned": 64.86,
-      "percent_started": 41.05,
+      "percent_owned": 66.85,
+      "percent_started": 43.16,
       "recent_activity_note": null
     },
     {
@@ -408,8 +408,8 @@
       "name": "Justice Hill",
       "pos": "RB",
       "proj_value": -1.62,
-      "percent_owned": 51.78,
-      "percent_started": 23.78,
+      "percent_owned": 52.2,
+      "percent_started": 24.01,
       "recent_activity_note": null
     },
     {
@@ -417,8 +417,8 @@
       "name": "Marvin Harrison Jr.",
       "pos": "WR",
       "proj_value": -1.65,
-      "percent_owned": 54.95,
-      "percent_started": 11.86,
+      "percent_owned": 55.19,
+      "percent_started": 12.02,
       "recent_activity_note": null
     }
   ]
